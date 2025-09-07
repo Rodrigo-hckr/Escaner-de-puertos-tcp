@@ -1,0 +1,13 @@
+Puertos abiertos en kidneylife.com.mx:
+puerto 21 esta abierto (servicio: ftp)
+puerto 22 esta abierto (servicio: ssh)
+puerto 26 esta abierto (servicio: desconocido)
+puerto 53 esta abierto (servicio: domain)
+puerto 80 esta abierto (servicio: http)
+puerto 110 esta abierto (servicio: pop3)
+puerto 143 esta abierto (servicio: imap)
+puerto 443 esta abierto (servicio: https)
+puerto 465 esta abierto (servicio: desconocido)
+puerto 587 esta abierto (servicio: desconocido)
+puerto 993 esta abierto (servicio: imaps)
+puerto 995 esta abierto (servicio: pop3s)
